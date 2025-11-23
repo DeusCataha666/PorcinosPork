@@ -1,0 +1,12 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Permitir lectura y escritura completa en la colección animales
+    // ⚠️ ADVERTENCIA: Estas reglas son solo para desarrollo
+    // En producción deberías implementar autenticación
+    match /animales/{document=**} {
+      allow read, write: if true;
+    }
+  }
+}
+

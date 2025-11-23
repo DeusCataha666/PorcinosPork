@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "560110138124",
+    "project_id": "porcino-dark",
+    "storage_bucket": "porcino-dark.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:560110138124:android:8f0eabbfe24792017a4f29",
+        "android_client_info": {
+          "package_name": "proyecto.escolar.c"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtSToRd0-RayFsBOCkm3GTZreY4ZB24js"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
